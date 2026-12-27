@@ -78,7 +78,7 @@ This can be used to promote the race, for example on social media. It’s best t
 ### Danger Zone
 
 - `Delete competitors` - deletes all competitors - is useful in case of duplicities appear, classes remain
-- `Delete all event data` - deletes competitors, classes, relays, password
+- `Delete all event data` - deletes competitors, classes, relays, password, entries
 - `Delete event` - completely deletes the entire event
 
 ## Limitations
